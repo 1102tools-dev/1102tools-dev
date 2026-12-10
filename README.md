@@ -4,7 +4,7 @@
 
 **Free, open-source U.S. federal contracting MCP servers and prompts for working with official government sources.**
 
-[MCP servers and setup](https://github.com/1102tools-dev/federal-contracting-mcps) · [Prompts](https://github.com/1102tools-dev/federal-contracting-prompts) · [1102tools.com](https://1102tools.com) · [Privacy](https://1102tools.com/privacy) · [YouTube](https://www.youtube.com/@WhatAmericaBuysTV) · [Live usage](https://1102tools.com/usage)
+[MCP servers and setup](https://github.com/1102tools-dev/federal-contracting-mcps) · [Prompts](https://github.com/1102tools-dev/federal-contracting-prompts) · [1102tools.com](https://1102tools.com) · [Privacy](https://1102tools.com/privacy) · [YouTube](https://www.youtube.com/@WhatAmericaBuysTV) · [Live usage](https://1102tools.com/usage) · [SAM.gov Explorer (interactive dashboard)](https://1102tools.com/sam-explorer)
 
 Independently developed and not affiliated with or endorsed by any federal agency.
 
@@ -12,7 +12,7 @@ Independently developed and not affiliated with or endorsed by any federal agenc
 
 Get these three first:
 
-1. **[SAM.gov](https://1102tools.com/mcp/sam-gov)**: where the work is. Find open opportunities to bid on, and check a company's registration and exclusions.
+1. **[SAM.gov](https://1102tools.com/mcp/sam-gov)**: where the work is. Find open opportunities to bid on, search 6 years of archived notices and sole-source J&As, and check a company's registration and exclusions.
 2. **[USAspending](https://1102tools.com/mcp/usaspending)**: who has the work now. See who won past contracts, for how much, and when they end.
 3. **[eCFR](https://1102tools.com/mcp/ecfr)**: what the rules say. Look up any FAR or DFARS clause and get the actual text, not an AI's guess.
 
