@@ -4,7 +4,8 @@
 
 **Free, open-source U.S. federal contracting MCP servers and prompts for working with official government sources.**
 
-[MCP servers and setup](https://github.com/1102tools-dev/federal-contracting-mcps) · [Prompts](https://github.com/1102tools-dev/federal-contracting-prompts) · [1102tools.com](https://1102tools.com) · [Privacy](https://1102tools.com/privacy) · [YouTube](https://www.youtube.com/@WhatAmericaBuysTV) · [Live usage](https://1102tools.com/usage) · [SAM.gov Explorer (interactive dashboard)](https://1102tools.com/sam-explorer) · [Bulk SAM.gov download page](https://1102tools.com/sam-downloads)
+[MCP servers and setup](https://github.com/1102tools-dev/federal-contracting-mcps) · [Prompts](https://github.com/1102tools-dev/federal-contracting-prompts) · [1102tools.com](https://1102tools.com) · [Privacy](https://1102tools.com/privacy) · [YouTube](https://www.youtube.com/@WhatAmericaBuysTV) · [Live usage](https://1102tools.com/usage)<br>
+[SAM.gov Explorer (interactive dashboard)](https://1102tools.com/sam-explorer) · [Bulk SAM.gov download page](https://1102tools.com/sam-downloads)
 
 Independently developed and not affiliated with or endorsed by any federal agency.
 
